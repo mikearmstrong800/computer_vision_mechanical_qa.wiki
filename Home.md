@@ -5,3 +5,5 @@ Tests can be completed in about twelve minutes - five minutes to set up the syst
 
 ## **Camera Calibration**
 
+Before using CVQA, the camera must be calibrated.  The calibration utility code uses the included ChArUco 9x14 calibration code.
+
