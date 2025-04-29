@@ -9,7 +9,7 @@ Before using CVQA, the camera must be set up and calibrated.  The calibration ut
 
 ### **Camera Setup**
 
-It's best to set up the camera in the normal QA environment.  That is, with the treatment room dark.  We turn all room lights off and only have a light over the sink on.  Turn on the field light and set the jaws to 40x40.  Align the board to the crosshairs.  Remember that the accuracy of the board and alignment will largely determine the precision of measurements.  With the field light on, set the aperture to the nearly fully closed and then adjust focus until the near and far ArUco markers are all in focus.
+It's best to set up the camera in the normal QA environment.  That is, with the treatment room dark.  We turn all room lights off and only have a light over the sink on.  Turn on the field light and set the jaws to 40x40.  Align the board to the crosshairs.  Remember that the accuracy of the board and alignment will largely determine the precision of measurements.  With the field light on, set the aperture to nearly fully closed and then adjust focus until the near and far ArUco markers are all in focus.
 
 ### **Camera Calibration**
 
