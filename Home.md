@@ -11,7 +11,7 @@ We purchased the standard 300x200 ChArUco calibration board from Calib.io (https
 
 We ordered the custom CVQA ArUco marker board from Calib.io as a custom order.  The PDF we sent them is in the CVQA System/ArUco Marker Board folder.
 
-Note that the included treatment plan for CVQA assumes the marker board is 1cm thick.  You'll need to modify the plan for your board if you choose to have one fabricated from a print shop or other source.  We had two boards printed and mounted by a local print shop before switching to Calib.io but the accuracy was not desirable.
+Note that the included treatment plan for CVQA assumes the marker board is 1cm thick.  You'll need to modify the plan for your board if you choose to have one fabricated from a print shop or other source.  We had two boards printed and mounted by a local print shop before switching to Calib.io because the accuracy was not desirable.
 
 ## **Camera Calibration**
 
