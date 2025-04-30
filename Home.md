@@ -5,6 +5,8 @@ Tests can be completed in about twelve minutes - five minutes to set up the syst
 
 ## **Building the System**
 
+A bill of materials is included in the CVQA System 
+
 ## **Camera Calibration**
 
 These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera and Edmund Optics 58-000 8.5mm lens.
