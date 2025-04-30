@@ -3,14 +3,18 @@
 Computer Vision Mechanical QA is a system for rapidly performing monthly mechanical quality assurance on medical linear accelerators.
 Tests can be completed in about twelve minutes - five minutes to set up the system and seven minutes to do the tests.  Below you will find helpful information to build, commission and use your own system.  The system is designed for a TrueBeam.
 
+## **Building the System**
+
 ## **Camera Calibration**
+
+These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera and Edmund Optics 58-000 8.5mm lens.
 
 Before using CVQA, the camera must be set up and calibrated.  The calibration utility uses the included ChArUco 9x14 calibration board.  A treatment plan for a Varian TrueBeam is used to move axes to the various camera poses.
 
 ### **Camera Setup**
 
-It's best to set up the camera in the normal QA environment.  That is, with the treatment room dark.  We turn all room lights off and only have a light over the sink on.  Turn on the field light and set the jaws to 40x40.  Align the board to the crosshairs.  Remember that the accuracy of the board and alignment will largely determine the precision of measurements.  With the field light on, set the aperture to nearly fully closed and then adjust focus until the near and far ArUco markers are all in focus.
-
+It's best to set up the camera in the normal QA environment.  The system should work over a fairly reasonable range of room brightness, but we recommend the treatment room being fairly dark.  For example, we turn all room lights off and only have a light over the sink on.  Turn on the field light and set the jaws to 40x40.  Align the board to the crosshairs.  Remember that the accuracy of the board and alignment will largely determine the precision of measurements.  With the field light on, set the aperture to nearly fully closed.  The narrow aperture gives a deep depth of field so you should be able to get both near and far markers into focus. Adjust focus until the near and far ArUco markers are all in focus.
+ 
 ### **Camera Calibration**
 
 Use the 9x14 ChArUco board from this repository for calibrations.  There is no configuration in the calibration utility for any other board.
