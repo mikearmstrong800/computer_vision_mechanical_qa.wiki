@@ -7,9 +7,15 @@ Tests can be completed in about twelve minutes - five minutes to set up the syst
 
 A materials list is included in the CVQA System/Materials folder, and Fusion, STEP and STL files are in the CVQA System/Camera Mount Hardware folder.  An STL of the entire camera mount is included in the CVQA System/Camera Mount Hardware folder so you can see what it's supposed to look like.  You'll need to 3D print the handle/camera mount (back_support_camera_mount-V2.STL).  The material isn't critical but we use PLA.  Four heat-set inserts need to be installed on the handle to attach the aluminum extrusions for the Varian MLC Port Film Graticule tray.  The aluminum extrusions that hold the Varian tray to the handle need to be fabricated from the CAD files. The shroud fits over the camera to help keep the lens from being accidentally adjusted.  The cap fits over the shroud to protect the lens and could be printed from flexible filament.
 
+We purchased the standard ChArUco calibration board from Calib.io (https://calib.io/products/charuco-targets?variant=9400454807599)
+
+We ordered the custom CVQA ArUco marker board from Calib.io as a custom order.  The PDF we sent them is in the CVQA System/ArUco Marker Board folder.
+
+Note that the included treatment plan for CVQA assumes the marker board is 1cm thick.  You'll need to modify the plan for your board if you choose to have one fabricated from a print shop or other source.  We had two boards printed and mounted by a local print shop before switching to Calib.io but the accuracy was not desirable.
+
 ## **Camera Calibration**
 
-These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera and Edmund Optics 58-000 8.5mm lens.
+These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera with an Edmund Optics 58-000 8.5mm lens.
 
 Before using CVQA, the camera must be set up and calibrated.  The calibration utility uses the included ChArUco 9x14 calibration board.  A treatment plan for a Varian TrueBeam is used to move axes to the various camera poses.
 
