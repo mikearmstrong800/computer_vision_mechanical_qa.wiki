@@ -5,7 +5,7 @@ Tests can be completed in about twelve minutes - five minutes to set up the syst
 
 ## **Building the System**
 
-A bill of materials is included in the CVQA System 
+A materials list is included in the CVQA System/Materials folder, and Fusion, STEP and STL files are in the CVQA System/Camera Mount Hardware folder.  You'll need to 3D print the handle/camera mount (back_support_camera_mount-V2.STL).  The material isn't critical but we use PLA.  Four heat-set inserts need to be installed on the handle to attach the aluminum extrusions for the Varian MLC Port Film Graticule tray.  The shroud fits over the camera to help keep the lens from being accidentally adjusted.  The cap fits over the shroud to protect the lens and could be printed from flexible filament.
 
 ## **Camera Calibration**
 
