@@ -15,7 +15,7 @@ Note that the included treatment plan for CVQA assumes the marker board is 1cm t
 
 ## **Camera Calibration**
 
-These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera with an Edmund Optics 58-000 8.5mm lens.
+These instructions assume you are using a Teledyne Flir Blackfly BFS-PGE-50S5M-C camera with an Edmund Optics 58-000 8.5 mm lens.
 
 Before using CVQA, the camera must be set up and calibrated.  The calibration utility uses the included ChArUco 9x14 calibration board.  A treatment plan for a Varian TrueBeam is used to move axes to the various camera poses.
 
