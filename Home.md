@@ -29,5 +29,7 @@ Use the 9x14 ChArUco board from this repository for calibrations.  There is no c
 
 Load the supplied TrueBeam camera calibration plan.  Click the "Start Live" button at the top right to start video.  Advance through the treatment plan and click "Acquire Image" for each position.  There are twenty in the plan.  When all twenty images have been acquired, click "Calibrate" and then "Save Calibration".  You can optionally click ">" to to Verity the images.  During verification, each image will be displayed, first the raw, followed by the corrected image.  The corrected image is also labeled with the RMS error.  This value is typically in the 1mm range.
 
-The calibration file, cvqa_config.xml was saved in CVQA Camera Calibration\config.  
+The calibration file, cvqa_config.xml was saved to CVQA Camera Calibration\config.
+
+
 
