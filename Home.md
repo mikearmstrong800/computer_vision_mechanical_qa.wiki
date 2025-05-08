@@ -27,9 +27,11 @@ It's best to set up the camera in the normal QA environment.  The system should 
 
 Use the 9x14 ChArUco board from this repository for calibrations.  There is no configuration in the calibration utility for any other board.
 
-Load the supplied TrueBeam camera calibration plan.  Click the "Start Live" button at the top right to start video.  Advance through the treatment plan and click "Acquire Image" for each position.  There are twenty in the plan.  When all twenty images have been acquired, click "Calibrate" and then "Save Calibration".  You can optionally click ">" to to Verity the images.  During verification, each image will be displayed, first the raw, followed by the corrected image.  The corrected image is also labeled with the RMS error.  This value is typically in the 1mm range.
+Load the supplied TrueBeam camera calibration plan.  Click the "Start Live" button at the top right to start video.  Advance through the treatment plan and click "Acquire Image" for each position.  There are twenty in the plan.  When all twenty images have been acquired, click "Calibrate" and then "Save Calibration".  You can optionally click ">" to Verify the images.  During verification, each image will be displayed, first the raw, followed by the corrected image.  The corrected image is labeled with the RMS error.  This value is typically in the 1mm range.
 
 The calibration file, cvqa_config.xml was saved to CVQA Camera Calibration\config.
+
+To load and calibrate an existing image set of the specified ChArUco board, you can right click on the Acquire Image button and point the dialog to the location of the image files.
 
 
 
