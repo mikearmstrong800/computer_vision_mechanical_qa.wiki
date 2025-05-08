@@ -33,5 +33,9 @@ The calibration file, cvqa_config.xml was saved to CVQA Camera Calibration\confi
 
 To load and calibrate an existing image set of the specified ChArUco board, you can right click on the Acquire Image button and point the dialog to the location of the image files.
 
+Camera calibration is based on the pinhole camera model.  There is much information online on the topic.  Here's information on OpenCV ChArUco calibration: https://docs.opencv.org/4.x/da/d13/tutorial_aruco_calibration.html
+
+
+
 
 
