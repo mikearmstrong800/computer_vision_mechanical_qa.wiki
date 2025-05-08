@@ -38,4 +38,3 @@ Camera calibration is based on the pinhole camera model.  There is much informat
 
 
 
-
