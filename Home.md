@@ -1,3 +1,6 @@
+NOTE:  As of 11/20/25 CVQA has been in clinical use for over five years.  At this time we're working on CVQA2 which is still in development.  We will update this wiki with a link to the new system when testing is complete and it's ready for clinical deployment.
+
+
 # **Computer Vision Mechanical QA (CVQA) Wiki**
 
 Computer Vision Mechanical QA is a system for rapidly performing monthly mechanical quality assurance on medical linear accelerators.
