@@ -40,7 +40,7 @@ Camera calibration is based on the pinhole camera model.  There is much informat
 
 ### **Fine Tuning the Camera Calibaraion Results**
 
-We have found that the camera matrix produced by the above calibration process needs to be refined (or tuned) to optimize the results of the vertical offset measurements.  This is done by (ADD DESCRIPTION)
+We have found that the camera matrix produced by the above calibration process needs to be refined (or tuned) to optimize the results of the vertical offset measurements.  This is done by (ADD DESCRIPTION) (comment from reviewer: "Maybe include quantify the tuning process (iterations, convergence criteria). Discuss whether this tuning is site-specific or transferable. Consider moving this to a limitations subsection.")
 
 
 
