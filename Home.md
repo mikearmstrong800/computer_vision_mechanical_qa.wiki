@@ -38,6 +38,10 @@ To load and calibrate an existing image set of the specified ChArUco board, you 
 
 Camera calibration is based on the pinhole camera model.  There is much information online on the topic.  Here's information on OpenCV ChArUco calibration: https://docs.opencv.org/4.x/da/d13/tutorial_aruco_calibration.html
 
+### **Fine Tuning the Camera Calibaraion Results**
+
+We have found that the camera matrix produced by the above calibration process needs to be refined (or tuned) to optimize the results of the vertical offset measurements.  This is done by (ADD DESCRIPTION)
+
 
 
 
